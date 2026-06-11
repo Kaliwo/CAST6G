@@ -1,0 +1,45 @@
+{
+  "ns3_program": "sim_nr_cast6g",
+  "controllers": ["Baseline", "CCF", "FCF"],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "global_args": {
+    "warmup": 60,
+    "progress": 0,
+    "progressIv": 5
+  },
+  "scenarios": [
+    {
+      "id": "load-low-delay0",
+      "args": {
+        "numUes": 40,
+        "simTime": 300,
+        "erllcMs": 2,
+        "bwMHz": 800,
+        "fcGHz": 28,
+        "ctrlDelayMs": 0
+      }
+    },
+    {
+      "id": "load-med-delay10",
+      "args": {
+        "numUes": 80,
+        "simTime": 300,
+        "erllcMs": 2,
+        "bwMHz": 800,
+        "fcGHz": 28,
+        "ctrlDelayMs": 10
+      }
+    },
+    {
+      "id": "load-high-delay30",
+      "args": {
+        "numUes": 120,
+        "simTime": 300,
+        "erllcMs": 2,
+        "bwMHz": 800,
+        "fcGHz": 28,
+        "ctrlDelayMs": 30
+      }
+    }
+  ]
+}

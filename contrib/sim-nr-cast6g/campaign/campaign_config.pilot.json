@@ -1,0 +1,41 @@
+{
+  "ns3_program": "sim_nr_cast6g",
+  "controllers": ["Baseline", "CCF", "FCF"],
+  "seeds": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "global_args": {
+    "simTime": 300,
+    "warmup": 60,
+    "erllcMs": 2,
+    "erllcBatch": 8,
+    "metricsStride": 25,
+    "bwMHz": 800,
+    "fcGHz": 28,
+    "ctrlTrace": 0,
+    "writeMetrics": 0,
+    "progress": 1,
+    "progressIv": 5
+  },
+  "scenarios": [
+    {
+      "id": "pilot-load40-delay0",
+      "args": {
+        "numUes": 40,
+        "ctrlDelayMs": 0
+      }
+    },
+    {
+      "id": "pilot-load80-delay10",
+      "args": {
+        "numUes": 80,
+        "ctrlDelayMs": 10
+      }
+    },
+    {
+      "id": "pilot-load120-delay30",
+      "args": {
+        "numUes": 120,
+        "ctrlDelayMs": 30
+      }
+    }
+  ]
+}

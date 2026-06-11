@@ -1,0 +1,36 @@
+{
+  "_deprecated": "Use campaign_config.baseline.json (generic scenario IDs).",
+  "ns3_program": "sim_nr_cast6g",
+  "controllers": ["Baseline", "CCF", "FCF"],
+  "seeds": [
+    1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,
+    26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50
+  ],
+  "global_args": {
+    "simTime": 300,
+    "warmup": 60,
+    "erllcMs": 2,
+    "erllcBatch": 8,
+    "metricsStride": 25,
+    "bwMHz": 800,
+    "fcGHz": 28,
+    "ctrlTrace": 0,
+    "writeMetrics": 0,
+    "progress": 0,
+    "progressIv": 10
+  },
+  "scenarios": [
+    {
+      "id": "load40_delay0",
+      "args": { "numUes": 40, "ctrlDelayMs": 0 }
+    },
+    {
+      "id": "load80_delay10",
+      "args": { "numUes": 80, "ctrlDelayMs": 10 }
+    },
+    {
+      "id": "load120_delay30",
+      "args": { "numUes": 120, "ctrlDelayMs": 30 }
+    }
+  ]
+}

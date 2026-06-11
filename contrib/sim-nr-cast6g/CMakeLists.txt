@@ -1,0 +1,21 @@
+build_lib(
+  LIBNAME sim-nr-cast6g
+  SOURCE_FILES
+    model/nr-cybertwin-rules.cc
+    model/nr-satisfaction-scorer.cc
+    model/nr-mac-scheduler-ccf.cc
+    model/nr-mac-scheduler-fcf.cc
+    model/sixg-abstract-network-simulator.cc
+  HEADER_FILES
+    model/nr-cybertwin-rules.h
+    model/nr-satisfaction-scorer.h
+    model/nr-mac-scheduler-ccf.h
+    model/nr-mac-scheduler-fcf.h
+    model/sixg-abstract-network-simulator.h
+  LIBRARIES_TO_LINK
+    ${libcore}
+    ${libnetwork}
+    ${libnr}
+  TEST_SOURCES
+    test/sim-nr-cast6g-test.cc
+)
